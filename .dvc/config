@@ -1,0 +1,6 @@
+[core]
+    remote = stockage
+['remote "stockage"']
+    url = ../../dvc_storage
+['remote "gdrive"']
+    url = gdrive://1ufvZ5MwnwEwPvLN-96gdlOp3t46qO-7o

@@ -1,0 +1,5 @@
+outs:
+- md5: 3e3d7f6f8a1f30e2991077011acfdb76
+  size: 1873084
+  hash: md5
+  path: airbnb_lyon2.csv

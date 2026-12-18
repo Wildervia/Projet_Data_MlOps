@@ -1,0 +1,8 @@
+{
+    "lignes_initiales": 9201,
+    "lignes_supprimees": 4132,
+    "lignes_retenues": 5069,
+    "train": 3041,
+    "validation": 1014,
+    "test": 1014
+}

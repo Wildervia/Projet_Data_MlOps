@@ -1,0 +1,9 @@
+{
+    "model": "ridge",
+    "run_id": "d7e97f018db84a36b4a59ec643a8be09",
+    "model_uri": "models:/m-710bcae4516d4562bf3c3de9d23a8182",
+    "mae": 49.43862577121743,
+    "rmse": 91.95435111096255,
+    "r2": 0.41819773880687583,
+    "dataset_sha256": "20a6c7e234ee73541f28cad869e6c705a1338ecbd08843471ed162b1d85c60fb"
+}

@@ -1,0 +1,37 @@
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environnements Python
+.venv/
+venv/
+
+# Stockage local MLflow
+mlflow_store/
+mlruns/
+mlartifacts/
+
+# Données
+/data/raw/*.csv
+/data/raw/*.parquet
+/data/processed/*.csv
+
+# Modèles entraînés
+/models/*.joblib
+/models/*.pkl
+
+# Prédictions générées
+/reports/evaluation/*_predictions.csv
+
+# Identifiants et secrets
+.env
+.env.*
+credentials*.json
+client_secret*.json
+service-account*.json
+secrets/
+
+# Fichiers système
+Thumbs.db
+.DS_Store

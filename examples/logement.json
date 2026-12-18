@@ -1,0 +1,12 @@
+{
+    "quartier": "2e Arrondissement",
+    "latitude": 45.756,
+    "longitude": 4.832,
+    "property_type": "Entire rental unit",
+    "room_type": "Entire home/apt",
+    "accommodates": 4,
+    "bedrooms": 2,
+    "beds": 2,
+    "minimum_nights": 2,
+    "host_is_superhost": "t"
+}
